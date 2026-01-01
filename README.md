@@ -1,10 +1,10 @@
 # PDF Merger 📄
 
-A modern, lightning-fast PDF merger with drag-and-drop functionality. Merge PDFs effortlessly in your browser — no installation required, 100% private.
+A simple, retro-styled PDF merger with drag-and-drop functionality. Merge PDFs effortlessly in your browser — no installation required, 100% private.
 
 ## 🚀 Live Demo
 
-[**Try it now on GitHub Pages →**](https://MuntasirMalek.github.io/pdf-merger/)
+**[Try it now on GitHub Pages →](https://MuntasirMalek.github.io/pdf-merger/)**
 
 ## ✨ Features
 
@@ -12,19 +12,9 @@ A modern, lightning-fast PDF merger with drag-and-drop functionality. Merge PDFs
 - 📂 **File Browser** - Traditional file selection via button
 - ⬆️ **Reorder Files** - Move files up/down with buttons
 - 🔒 **100% Private** - All processing happens in your browser
-- 📱 **Mobile Friendly** - Works on any device
+- 📱 **Mobile Friendly** - Responsive design for any device
 - 📶 **Works Offline** - PWA support for offline use
-- ⌨️ **Keyboard Shortcuts** - Power user friendly
-
-## 🎮 Keyboard Shortcuts
-
-| Shortcut | Action |
-|----------|--------|
-| `Ctrl + O` | Add files |
-| `Ctrl + ↑` | Move selected file up |
-| `Ctrl + ↓` | Move selected file down |
-| `Delete` | Remove selected file |
-| `Ctrl + M` | Merge PDFs |
+- 🎮 **Retro UI** - Classic 90s computer aesthetic
 
 ## 🛠️ Tech Stack
 
@@ -48,7 +38,7 @@ Simply visit the [GitHub Pages link](https://MuntasirMalek.github.io/pdf-merger/
    cd pdf-merger
    python3 -m http.server 3000
    ```
-3. Open [http://localhost:3000](http://localhost:3000)
+3. Open http://localhost:3000
 
 ### Install as App
 1. Visit the site on your phone/desktop
@@ -61,7 +51,7 @@ Simply visit the [GitHub Pages link](https://MuntasirMalek.github.io/pdf-merger/
 pdf-merger/
 ├── index.html      # Main app
 ├── app.js          # PDF merger logic using pdf-lib
-├── style.css       # Styling and animations
+├── style.css       # Retro styling
 ├── sw.js           # Service worker for offline
 ├── manifest.json   # PWA manifest
 ├── logo.png        # App icon
@@ -89,11 +79,6 @@ Contributions welcome! Feel free to:
 ## 📄 License
 
 MIT License - feel free to use in your own projects!
-
-## 📞 Contact
-
-- GitHub: [@MuntasirMalek](https://github.com/MuntasirMalek)
-- Email: [muntasirmalekutsho@gmail.com](mailto:muntasirmalekutsho@gmail.com)
 
 ## 🙏 Acknowledgments
 
