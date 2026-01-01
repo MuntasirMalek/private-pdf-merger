@@ -407,20 +407,73 @@ kbd {
     text-decoration: underline;
 }
 
-/* Responsive */
+/* Responsive - Tablet */
+@media (max-width: 768px) {
+    .main {
+        padding: 20px 30px;
+    }
+
+    .drop-icon {
+        font-size: 100px;
+        margin-bottom: 24px;
+    }
+
+    .drop-text {
+        font-size: 48px;
+    }
+
+    .drop-subtext {
+        font-size: 24px;
+        margin: 16px 0 28px;
+    }
+
+    .btn {
+        font-size: 22px;
+        padding: 14px 28px;
+        min-height: 56px;
+    }
+}
+
+/* Responsive - Mobile */
 @media (max-width: 520px) {
-    body {
-        padding: 0;
-        align-items: flex-start;
+    .header {
+        padding: 10px 16px;
     }
 
-    .container {
-        max-width: 100%;
-        border-width: 0;
+    .logo-icon {
+        font-size: 24px;
     }
 
-    .shortcuts {
-        display: none;
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    .main {
+        padding: 16px;
+    }
+
+    .drop-zone {
+        padding: 32px 20px;
+    }
+
+    .drop-icon {
+        font-size: 64px;
+        margin-bottom: 16px;
+    }
+
+    .drop-text {
+        font-size: 28px;
+    }
+
+    .drop-subtext {
+        font-size: 18px;
+        margin: 12px 0 20px;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 12px 20px;
+        min-height: 48px;
     }
 
     .controls {
@@ -436,5 +489,13 @@ kbd {
     .btn-primary {
         width: 100%;
         justify-content: center;
+    }
+
+    .footer {
+        padding: 10px 16px;
+    }
+
+    .credit {
+        font-size: 12px;
     }
 }
