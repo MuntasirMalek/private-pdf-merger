@@ -113,7 +113,7 @@ body {
     background: var(--bg-field);
     border: 2px solid;
     border-color: var(--border-dark) var(--border-light) var(--border-light) var(--border-dark);
-    padding: 24px 16px;
+    padding: 48px 32px;
     text-align: center;
     cursor: pointer;
 }
@@ -124,35 +124,35 @@ body {
 }
 
 .drop-icon {
-    font-size: 80px;
-    margin-bottom: 20px;
+    font-size: 140px;
+    margin-bottom: 32px;
 }
 
 .drop-text {
     font-family: 'VT323', monospace;
-    font-size: 36px;
+    font-size: 64px;
     color: var(--text-primary);
 }
 
 .drop-subtext {
-    font-size: 20px;
+    font-size: 32px;
     color: var(--text-disabled);
-    margin: 12px 0 24px;
+    margin: 20px 0 40px;
 }
 
 /* Classic 3D Buttons */
 .btn {
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
-    font-size: 18px;
-    padding: 12px 24px;
+    font-size: 28px;
+    padding: 16px 32px;
     background: var(--bg-window);
     border: 3px solid;
     border-color: var(--border-light) var(--border-darker) var(--border-darker) var(--border-light);
     cursor: pointer;
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    min-height: 48px;
+    gap: 10px;
+    min-height: 64px;
 }
 
 .btn:hover {
