@@ -64,10 +64,10 @@ body {
 /* Window Title Bar */
 .header {
     background: var(--bg-titlebar);
-    padding: 3px 4px;
+    padding: 6px 12px;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
     user-select: none;
 }
 
@@ -78,12 +78,12 @@ body {
 }
 
 .logo-icon {
-    font-size: 14px;
+    font-size: 20px;
 }
 
 .logo h1 {
     font-family: 'VT323', monospace;
-    font-size: 14px;
+    font-size: 20px;
     font-weight: normal;
     color: var(--text-titlebar);
     letter-spacing: 0;
@@ -136,35 +136,35 @@ body {
 }
 
 .drop-icon {
-    font-size: 32px;
-    margin-bottom: 8px;
+    font-size: 56px;
+    margin-bottom: 16px;
 }
 
 .drop-text {
     font-family: 'VT323', monospace;
-    font-size: 18px;
+    font-size: 28px;
     color: var(--text-primary);
 }
 
 .drop-subtext {
-    font-size: 11px;
+    font-size: 16px;
     color: var(--text-disabled);
-    margin: 6px 0 12px;
+    margin: 10px 0 20px;
 }
 
 /* Classic 3D Buttons */
 .btn {
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
-    font-size: 11px;
-    padding: 4px 12px;
+    font-size: 14px;
+    padding: 8px 16px;
     background: var(--bg-window);
     border: 2px solid;
     border-color: var(--border-light) var(--border-darker) var(--border-darker) var(--border-light);
     cursor: pointer;
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-    min-height: 23px;
+    gap: 6px;
+    min-height: 36px;
 }
 
 .btn:hover {
