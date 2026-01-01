@@ -64,10 +64,10 @@ body {
 /* Window Title Bar */
 .header {
     background: var(--bg-titlebar);
-    padding: 6px 12px;
+    padding: 12px 20px;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     user-select: none;
 }
 
@@ -78,12 +78,12 @@ body {
 }
 
 .logo-icon {
-    font-size: 20px;
+    font-size: 32px;
 }
 
 .logo h1 {
     font-family: 'VT323', monospace;
-    font-size: 20px;
+    font-size: 32px;
     font-weight: normal;
     color: var(--text-titlebar);
     letter-spacing: 0;
@@ -97,14 +97,14 @@ body {
 .header::after {
     content: '_ □ ✕';
     margin-left: auto;
-    font-size: 10px;
+    font-size: 16px;
     color: var(--text-titlebar);
     background: var(--bg-window);
-    padding: 1px 2px;
-    border: 1px solid;
+    padding: 4px 8px;
+    border: 2px solid;
     border-color: var(--border-light) var(--border-darker) var(--border-darker) var(--border-light);
     font-family: 'Courier New', monospace;
-    letter-spacing: 4px;
+    letter-spacing: 8px;
 }
 
 /* Main Content Area */
@@ -136,35 +136,35 @@ body {
 }
 
 .drop-icon {
-    font-size: 56px;
-    margin-bottom: 16px;
+    font-size: 80px;
+    margin-bottom: 20px;
 }
 
 .drop-text {
     font-family: 'VT323', monospace;
-    font-size: 28px;
+    font-size: 36px;
     color: var(--text-primary);
 }
 
 .drop-subtext {
-    font-size: 16px;
+    font-size: 20px;
     color: var(--text-disabled);
-    margin: 10px 0 20px;
+    margin: 12px 0 24px;
 }
 
 /* Classic 3D Buttons */
 .btn {
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
-    font-size: 14px;
-    padding: 8px 16px;
+    font-size: 18px;
+    padding: 12px 24px;
     background: var(--bg-window);
-    border: 2px solid;
+    border: 3px solid;
     border-color: var(--border-light) var(--border-darker) var(--border-darker) var(--border-light);
     cursor: pointer;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    min-height: 36px;
+    gap: 8px;
+    min-height: 48px;
 }
 
 .btn:hover {
@@ -383,8 +383,8 @@ body {
 /* Footer */
 .footer {
     background: var(--bg-window);
-    padding: 4px 12px;
-    border-top: 1px solid var(--border-dark);
+    padding: 12px 20px;
+    border-top: 2px solid var(--border-dark);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -392,25 +392,25 @@ body {
 
 .shortcuts {
     display: flex;
-    gap: 12px;
+    gap: 20px;
 }
 
 .shortcut {
-    font-size: 10px;
+    font-size: 14px;
     color: var(--text-primary);
 }
 
 kbd {
     background: var(--bg-window);
-    border: 1px solid;
+    border: 2px solid;
     border-color: var(--border-light) var(--border-dark) var(--border-dark) var(--border-light);
-    padding: 0 3px;
+    padding: 2px 6px;
     font-family: inherit;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .credit {
-    font-size: 10px;
+    font-size: 14px;
     color: var(--text-disabled);
 }
 
