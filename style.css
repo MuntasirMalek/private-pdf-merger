@@ -39,10 +39,8 @@ body {
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
     background: var(--bg-desktop);
     min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
+    margin: 0;
+    padding: 0;
 
     /* CRT scanline effect */
     background-image:
@@ -53,14 +51,14 @@ body {
             transparent 2px);
 }
 
-/* Window Container */
+/* Window Container - Full Screen */
 .container {
     background: var(--bg-window);
-    border: 2px solid;
-    border-color: var(--border-light) var(--border-darker) var(--border-darker) var(--border-light);
-    box-shadow: 1px 1px 0 var(--border-darker);
-    max-width: 500px;
-    width: 100%;
+    border: none;
+    box-shadow: none;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Window Title Bar */
@@ -111,8 +109,15 @@ body {
 
 /* Main Content Area */
 .main {
-    padding: 12px;
+    padding: 24px;
     background: var(--bg-window);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
 }
 
 /* Drop Zone - Sunken field */
