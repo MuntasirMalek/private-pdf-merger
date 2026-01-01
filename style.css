@@ -93,19 +93,7 @@ body {
     display: none;
 }
 
-/* Window title buttons */
-.header::after {
-    content: '_ □ ✕';
-    margin-left: auto;
-    font-size: 16px;
-    color: var(--text-titlebar);
-    background: var(--bg-window);
-    padding: 4px 8px;
-    border: 2px solid;
-    border-color: var(--border-light) var(--border-darker) var(--border-darker) var(--border-light);
-    font-family: 'Courier New', monospace;
-    letter-spacing: 8px;
-}
+/* Window title buttons - removed */
 
 /* Main Content Area */
 .main {
