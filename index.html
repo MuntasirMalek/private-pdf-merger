@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern, lightning-fast PDF merger with drag-and-drop functionality. Merge PDFs effortlessly in your browser.">
+    <meta name="theme-color" content="#0f0f23">
+    <title>PDF Merger 📄</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">📄</span>
+                <h1>PDF Merger</h1>
+            </div>
+            <p class="tagline">Merge PDFs instantly in your browser • 100% Private</p>
+        </header>
+
+        <main class="main">
+            <!-- Drop Zone -->
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-zone-content">
+                    <div class="drop-icon">📁</div>
+                    <p class="drop-text">Drag & drop PDF files here</p>
+                    <p class="drop-subtext">or</p>
+                    <button class="btn btn-secondary" id="addFilesBtn">
+                        <span class="btn-icon">➕</span>
+                        Add Files
+                    </button>
+                    <input type="file" id="fileInput" accept=".pdf" multiple hidden>
+                </div>
+            </div>
+
+            <!-- File List -->
+            <div class="file-list-container" id="fileListContainer">
+                <div class="file-list-header">
+                    <h2>Files to Merge</h2>
+                    <span class="file-count" id="fileCount">0 files</span>
+                </div>
+                <ul class="file-list" id="fileList"></ul>
+                
+                <!-- Controls -->
+                <div class="controls">
+                    <div class="controls-left">
+                        <button class="btn btn-icon-only" id="moveUpBtn" title="Move Up (Ctrl+↑)">
+                            <span>↑</span>
+                        </button>
+                        <button class="btn btn-icon-only" id="moveDownBtn" title="Move Down (Ctrl+↓)">
+                            <span>↓</span>
+                        </button>
+                        <button class="btn btn-danger" id="removeBtn" title="Remove (Delete)">
+                            <span class="btn-icon">🗑️</span>
+                            Remove
+                        </button>
+                        <button class="btn btn-ghost" id="clearAllBtn">
+                            Clear All
+                        </button>
+                    </div>
+                    <button class="btn btn-primary" id="mergeBtn" disabled>
+                        <span class="btn-icon">🔗</span>
+                        Merge PDFs
+                    </button>
+                </div>
+            </div>
+
+            <!-- Status Messages -->
+            <div class="status" id="status"></div>
+        </main>
+
+        <footer class="footer">
+            <div class="shortcuts">
+                <span class="shortcut"><kbd>Ctrl</kbd>+<kbd>O</kbd> Add</span>
+                <span class="shortcut"><kbd>Ctrl</kbd>+<kbd>↑↓</kbd> Reorder</span>
+                <span class="shortcut"><kbd>Del</kbd> Remove</span>
+                <span class="shortcut"><kbd>Ctrl</kbd>+<kbd>M</kbd> Merge</span>
+            </div>
+            <p class="credit">Made with ❤️ by <a href="https://github.com/MuntasirMalek" target="_blank">Muntasir Malek</a></p>
+        </footer>
+    </div>
+
+    <!-- pdf-lib from CDN -->
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
