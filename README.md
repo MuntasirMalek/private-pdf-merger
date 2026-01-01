@@ -4,7 +4,7 @@ A simple, retro-styled PDF merger with drag-and-drop functionality. Merge PDFs e
 
 ## 🚀 Live Demo
 
-**[Try it now on GitHub Pages →](https://MuntasirMalek.github.io/pdf-merger/)**
+**[Try it now on GitHub Pages →](https://MuntasirMalek.github.io/private-pdf-merger/)**
 
 ## ✨ Features
 
@@ -26,16 +26,16 @@ A simple, retro-styled PDF merger with drag-and-drop functionality. Merge PDFs e
 ## 📦 Installation
 
 ### Use Online
-Simply visit the [GitHub Pages link](https://MuntasirMalek.github.io/pdf-merger/) and start merging!
+Simply visit the [GitHub Pages link](https://MuntasirMalek.github.io/private-pdf-merger/) and start merging!
 
 ### Self-Host
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MuntasirMalek/pdf-merger.git
+   git clone https://github.com/MuntasirMalek/private-pdf-merger.git
    ```
 2. Serve with any static server:
    ```bash
-   cd pdf-merger
+   cd private-pdf-merger
    python3 -m http.server 3000
    ```
 3. Open http://localhost:3000
@@ -48,7 +48,7 @@ Simply visit the [GitHub Pages link](https://MuntasirMalek.github.io/pdf-merger/
 ## 📁 Project Structure
 
 ```
-pdf-merger/
+private-pdf-merger/
 ├── index.html      # Main app
 ├── app.js          # PDF merger logic using pdf-lib
 ├── style.css       # Retro styling
